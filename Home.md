@@ -136,7 +136,7 @@ Les essaims de drones autonomes redéfinissent la souveraineté technologique eu
 
 **Vous avez le code. Vous avez les bateaux. Le vent fera le reste.**
 
-**Bonne chance à tous les 4 équipages.** 🚤🚤🚤
+**Bonne chance aux 4 équipages.** 🚤🚤🚤
 
 ---
 
