@@ -36,7 +36,7 @@ Le Cube Orange joue le rôle de **multiplexeur matériel**. Le paramètre `SERVO
 ### Documentation complète
 
 Schéma de câblage, paramètres Mission Planner, configuration Raspberry Pi et script Python validé (v8) :
-→ [Focus PoC — Documentation](docs/focus_poc_doc.html)
+→ [Focus PoC — Documentation](https://github.com/fredplain/SwarmZ/tree/main/PoC%20Full)
 
 ### Matériel utilisé
 
