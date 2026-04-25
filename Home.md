@@ -17,17 +17,19 @@ La bascule est instantanée, sans redémarrage ni reconnexion. La télécommande
 
 ### Architecture
 
-J4C05 ──2.4GHz──► J5C01R ──PPM──► BCUBE ──► Cube Orange RC IN
-│
-ArduRover MANUAL
-│
-┌─────────────────┴──────────────────┐
-CH3 haut                              CH3 bas
-RC direct                           Pi override
-(passthrough)                  (RC_CHANNELS_OVERRIDE)
-│
-Raspberry Pi 4
-pymavlink @ 57600
+
+    J4C05 ──2.4GHz──► J5C01R ──PPM──► BCUBE ──► Cube Orange RC IN
+                                                        │
+                                                  ArduRover MANUAL
+                                                        │
+                              ┌─────────────────────────┴──────────────────────────┐
+                         CH3 haut                                              CH3 bas
+                      Télécommande directe                             Ordinateur embarqué
+                       (passthrough RC)                          (RC_CHANNELS_OVERRIDE Pi)
+                                                                              │
+                                                                       Raspberry Pi 4
+                                                                      pymavlink @ 57600
+
 
 ### Principe clé
 
